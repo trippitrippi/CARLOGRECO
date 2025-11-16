@@ -1,0 +1,33 @@
+
+import { Language } from '../types';
+
+export const LANGUAGES: Language[] = [
+  { code: 'en-US', name: 'English (United States)' },
+  { code: 'es-ES', name: 'Spanish (Spain)' },
+  { code: 'fr-FR', name: 'French (France)' },
+  { code: 'de-DE', name: 'German (Germany)' },
+  { code: 'it-IT', name: 'Italian (Italy)' },
+  { code: 'pt-BR', name: 'Portuguese (Brazil)' },
+  { code: 'ru-RU', name: 'Russian (Russia)' },
+  { code: 'ja-JP', name: 'Japanese (Japan)' },
+  { code: 'ko-KR', name: 'Korean (South Korea)' },
+  { code: 'zh-CN', name: 'Chinese, Mandarin (Simplified, China)' },
+  { code: 'hi-IN', name: 'Hindi (India)' },
+  { code: 'ar-SA', name: 'Arabic (Saudi Arabia)' },
+  { code: 'bn-IN', name: 'Bengali (India)' },
+  { code: 'nl-NL', name: 'Dutch (Netherlands)' },
+  { code: 'pl-PL', name: 'Polish (Poland)' },
+  { code: 'sv-SE', name: 'Swedish (Sweden)' },
+  { code: 'tr-TR', name: 'Turkish (Turkey)' },
+  { code: 'uk-UA', name: 'Ukrainian (Ukraine)' },
+  { code: 'vi-VN', name: 'Vietnamese (Vietnam)' },
+  { code: 'cmn-CN', name: 'Chinese, Mandarin (Simplified, China)' },
+  { code: 'cmn-TW', name: 'Chinese, Mandarin (Traditional, Taiwan)' },
+  { code: 'yue-HK', name: 'Chinese, Cantonese (Traditional, Hong Kong)' },
+  { code: 'en-AU', name: 'English (Australia)' },
+  { code: 'en-GB', name: 'English (United Kingdom)' },
+  { code: 'en-IN', name: 'English (India)' },
+  { code: 'fr-CA', name: 'French (Canada)' },
+  { code: 'es-MX', name: 'Spanish (Mexico)' },
+  { code: 'es-US', name: 'Spanish (United States)' },
+];

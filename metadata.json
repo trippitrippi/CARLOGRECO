@@ -1,0 +1,9 @@
+{
+  "name": "Walkie Talkie",
+  "description": "A P2P voice communication app that feels like a classic walkie talkie, with optional real-time translation features. Powered by Gemini for crystal-clear communication across any language.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera",
+    "display-capture"
+  ]
+}
